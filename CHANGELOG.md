@@ -2,6 +2,14 @@
 
 All notable changes to `WP 404 Caching` will be documented in this file.
 
+## Unreleased
+
+- Bumped minimum PHP version to 8.4.
+- The cache time, stale cache time and cache group filters now fall back to
+  their defaults when a filter returns the wrong type. Previously, a cache time
+  that was not an integer caused a fatal error.
+- Github Action: test against PHP 8.4, 8.5 and 8.6.
+
 ## 1.3.0
 
 - Only use `wp_remote_get()` to make the request to prime the 404 cache.
