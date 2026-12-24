@@ -2,7 +2,7 @@
 
 All notable changes to `WP 404 Caching` will be documented in this file.
 
-## Unreleased
+## 2.0.0
 
 - Bumped minimum PHP version to 8.4.
 - The cache time, stale cache time and cache group filters now fall back to
